@@ -45,13 +45,13 @@ export default function Home() {
                 QUALITY, TECHNOLOGY, VALUE, PERFORMANCE, and USER EXPERIENCE.
               </p>
             </div>
-            <div className="flex-1">
+            <div className="flex-1 flex justify-center">
               <Image
-                src="/placeholder.svg?height=400&width=600"
-                alt="Invel Manufacturing Facility"
+                src="/invel-factory.png"
+                alt="Invel Manufacturing Facility Overview"
                 width={600}
                 height={400}
-                className="w-full rounded-lg shadow-lg"
+                className="rounded-lg shadow-lg w-auto justify-center"
               />
             </div>
           </div>
@@ -64,8 +64,8 @@ export default function Home() {
           <h2 className="section-title">Our Certifications</h2>
           <div className="flex justify-center flex-wrap gap-10">
             <div className="bg-white p-5 rounded-lg shadow-md text-center w-60">
-              <Image
-                src="/placeholder.svg?height=100&width=100"
+              <img
+                src="/cert1.webp"
                 alt="ISO 9001:2015"
                 width={100}
                 height={100}
@@ -75,8 +75,8 @@ export default function Home() {
               <p>Quality Management System</p>
             </div>
             <div className="bg-white p-5 rounded-lg shadow-md text-center w-60">
-              <Image
-                src="/placeholder.svg?height=100&width=100"
+              <img
+                src="/cert2.png"
                 alt="IATF 16949:2016"
                 width={100}
                 height={100}
@@ -86,8 +86,8 @@ export default function Home() {
               <p>Automotive Quality Management</p>
             </div>
             <div className="bg-white p-5 rounded-lg shadow-md text-center w-60">
-              <Image
-                src="/placeholder.svg?height=100&width=100"
+              <img
+                src="/cert3.png"
                 alt="ISO 14001:2015"
                 width={100}
                 height={100}
@@ -134,7 +134,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="border border-gray-200 bg-white rounded-lg overflow-hidden transition-transform hover:-translate-y-1 hover:shadow-xl">
               <div className="h-48 bg-gray-100 flex items-center justify-center">
-                <Image
+                <img
                   src="/placeholder.svg?height=200&width=300"
                   alt="Fire Detection and Suppression System"
                   width={300}

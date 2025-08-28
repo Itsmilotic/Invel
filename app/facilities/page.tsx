@@ -31,13 +31,13 @@ export default function FacilitiesPage() {
                 management (ISO 14001:2015).
               </p>
             </div>
-            <div className="flex-1">
+            <div className="flex-1 flex justify-center">
               <Image
-                src="/placeholder.svg?height=400&width=600"
+                src="/invel-factory.png"
                 alt="Invel Manufacturing Facility Overview"
                 width={600}
                 height={400}
-                className="rounded-lg shadow-lg"
+                className="rounded-lg shadow-lg w-auto object-contain"
               />
             </div>
           </div>
@@ -64,10 +64,10 @@ export default function FacilitiesPage() {
                 </div>
                 <div className="flex-1">
                   <Image
-                    src="/placeholder.svg?height=200&width=300"
+                    src="/pcb.png"
                     alt="PCB Production Line"
                     width={300}
-                    height={200}
+                    height={300}
                     className="rounded-lg"
                   />
                 </div>
@@ -86,9 +86,9 @@ export default function FacilitiesPage() {
                     <li>Automated quality control checkpoints</li>
                   </ul>
                 </div>
-                <div className="flex-1">
+                <div className="flex-1 max-h-100">
                   <Image
-                    src="/placeholder.svg?height=200&width=300"
+                    src="/assembly-line.png"
                     alt="Assembly Line"
                     width={300}
                     height={200}

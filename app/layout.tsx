@@ -17,7 +17,7 @@ export default function RootLayout({
     <html lang="en">
       <body className="text-gray-800 leading-relaxed">
         {/* Header Section */}
-        <header className="bg-blue shadow-md sticky top-0 z-10">
+        <header className="bg-white shadow-md sticky top-0 z-10">
           <div className="bg-blue-700 text-white py-2 text-sm">
             <div className="container mx-auto max-w-7xl px-4 flex flex-col md:flex-row justify-between items-center">
               <div className="flex gap-5">
@@ -29,11 +29,18 @@ export default function RootLayout({
               </div>
             </div>
           </div>
-          <div className="container mx-auto max-w-7xl px-4">
+          <div className="bg-white container mx-auto max-w-7xl px-4">
             <div className="flex flex-col md:flex-row justify-between items-center py-4">
-              <Link href="/" className="text-2xl font-bold text-blue-700">
-                INVEL TECHNOLOGIES
-              </Link>
+              <Link href="/" className="flex items-center">
+              <div className="flex items-center space-x-4">
+                <img src="/logo-header.png" alt="Logo" className="h-10 w-10" />
+                <span className="text-2xl font-bold">
+                  <span className="text-blue-700">INVEL </span>
+                  <span className="text-yellow-400">TECHNOLOGIES</span>
+                </span>
+
+              </div>
+            </Link>
               <nav>
                 <ul className="flex flex-col md:flex-row items-center gap-4 md:gap-6">
                   <li>
@@ -185,7 +192,7 @@ export default function RootLayout({
             </div>
 
             <div className="text-center pt-5 border-t border-gray-800">
-              <p className="text-gray-400">&copy; {new Date().getFullYear()} Invel Technologies Pvt. Ltd.</p>
+              <p className="text-gray-400">&copy; {new Date().getFullYear()} Invel Technologies Pvt. Ltd. &nbsp;|&nbsp; Built by Srijan Kumar & Parv Jain</p>
             </div>
           </div>
         </footer>
